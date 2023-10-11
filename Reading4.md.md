@@ -1,4 +1,4 @@
-# Israel's Ops Readings
+# Israel's Ops Reading Notes
 ## Reading 4
 
 ### Why it matters?
