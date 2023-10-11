@@ -1,4 +1,4 @@
-# Israels Ops Reading Notes
+# Israel's Ops Reading Notes
 
 ## Reading #1
 
