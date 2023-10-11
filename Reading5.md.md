@@ -11,3 +11,7 @@
 3. What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
 
 4. Explain what Linux is, using anything except English.
+
+### source
+https://ubuntu.com/tutorials/command-line-for-beginners#1-overview
+
