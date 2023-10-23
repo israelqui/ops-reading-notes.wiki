@@ -1,7 +1,7 @@
 # Israel's Ops Reading
 ## Reading 9
 ### Why does it matter?
-We would be operating with windows 10 pro and it's important to know the basic commands since each OS has different ways to interpret code. Its important to know how windows OS works because its a well know OS that Companies use.
+We would be operating with windows 10 pro and it's important to know the basic commands since each OS has different ways to interpret code. It's important to know how windows OS works because its a well know OS that Companies use.
 
 1. What is the Command Prompt?
 Command prompt is a command line interpreter application available in most Windows operating systems. Its used to execute entered commands. Most of those commands automate task via scripts and batch files, perform advanced administrative functions, and troubleshoot or solve certain kinds of Windows issues.
